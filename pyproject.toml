@@ -1,0 +1,25 @@
+[project]
+name = "root_cern"
+version = "1.0.0"
+requires-python = ">=3.13"
+
+dependencies = [
+    "matplotlib",
+    "pylhe",
+    "awkward",
+    "numpy>=2.5.5",
+    "root>=6.42.0a1",
+]
+
+[tool.uv]
+allow-insecure-host = ["download.pytorch.org", "download-r2.pytorch.org"]
+constraint-dependencies = ["numba>=0.61"]
+native-tls = true
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu130", marker = "platform_system == 'Windows'" }
