@@ -1,0 +1,100 @@
+launch /home/azhen/projects/psi--lgw/psi_pair_scan -n psi_500
+shower=Pythia8
+detector=Delphes
+done
+set nevents 10000
+set mpsi1 500
+set mpsi2 500
+set width 9910001 1.0
+set width 9910002 1.0
+done
+launch /home/azhen/projects/psi--lgw/psi_pair_scan -n psi_1000
+shower=Pythia8
+detector=Delphes
+done
+set nevents 10000
+set mpsi1 1000
+set mpsi2 1000
+set width 9910001 1.0
+set width 9910002 1.0
+done
+launch /home/azhen/projects/psi--lgw/psi_pair_scan -n psi_1500
+shower=Pythia8
+detector=Delphes
+done
+set nevents 10000
+set mpsi1 1500
+set mpsi2 1500
+set width 9910001 1.0
+set width 9910002 1.0
+done
+launch /home/azhen/projects/psi--lgw/psi_pair_scan -n psi_2000
+shower=Pythia8
+detector=Delphes
+done
+set nevents 10000
+set mpsi1 2000
+set mpsi2 2000
+set width 9910001 1.0
+set width 9910002 1.0
+done
+launch /home/azhen/projects/psi--lgw/psi_pair_scan -n psi_2500
+shower=Pythia8
+detector=Delphes
+done
+set nevents 10000
+set mpsi1 2500
+set mpsi2 2500
+set width 9910001 1.0
+set width 9910002 1.0
+done
+launch /home/azhen/projects/psi--lgw/psi_pair_scan -n psi_3000
+shower=Pythia8
+detector=Delphes
+done
+set nevents 10000
+set mpsi1 3000
+set mpsi2 3000
+set width 9910001 1.0
+set width 9910002 1.0
+done
+launch /home/azhen/projects/psi--lgw/psi_pair_scan -n psi_3500
+shower=Pythia8
+detector=Delphes
+done
+set nevents 10000
+set mpsi1 3500
+set mpsi2 3500
+set width 9910001 1.0
+set width 9910002 1.0
+done
+launch /home/azhen/projects/psi--lgw/psi_pair_scan -n psi_4000
+shower=Pythia8
+detector=Delphes
+done
+set nevents 10000
+set mpsi1 4000
+set mpsi2 4000
+set width 9910001 1.0
+set width 9910002 1.0
+done
+launch /home/azhen/projects/psi--lgw/psi_pair_scan -n psi_4500
+shower=Pythia8
+detector=Delphes
+done
+set nevents 10000
+set mpsi1 4500
+set mpsi2 4500
+set width 9910001 1.0
+set width 9910002 1.0
+done
+launch /home/azhen/projects/psi--lgw/psi_pair_scan -n psi_5000
+shower=Pythia8
+detector=Delphes
+done
+set nevents 10000
+set mpsi1 5000
+set mpsi2 5000
+set width 9910001 1.0
+set width 9910002 1.0
+done
